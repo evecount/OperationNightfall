@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentinel | Operation Nightfall</title>
+  <meta name="description" content="In-browser DFIR investigation console for Operation Nightfall. Simulated case files, pandas-style triage, and the Sentinel threat console.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to investigation</a>
+
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">NF</span>
+      <div>
+        <p class="kicker">Eve Count · Operation Nightfall</p>
+        <h1>Sentinel Forensic Threat Console</h1>
+      </div>
+    </div>
+    <p class="credit">Powered by Eve Count · Co-created by Gwendalynn Lim and Gemini</p>
+    <p class="banner" id="unlock-banner" hidden>Full version unlocked on this browser.</p>
+  </header>
+
+  <div class="layout">
+    <nav class="rail" aria-label="Case stages">
+      <p class="rail-label">Case files</p>
+      <ol id="stage-nav"></ol>
+      <div class="rail-card">
+        <h2>Case Evidence</h2>
+        <p>Simulated logs generated in this browser, plus the bundled sample dataset.</p>
+        <button type="button" class="btn ghost" id="btn-extract">Extract evidence files</button>
+        <p class="hint" id="extract-status">No evidence extracted yet.</p>
+      </div>
+      <div class="rail-card">
+        <h2>Contribute to Grid</h2>
+        <p>Local pledge only. This static console does not transmit to a live grid.</p>
+        <label>GitHub Repo URL
+          <input id="repo-url" type="url" placeholder="https://github.com/username/repo">
+        </label>
+        <label>CSV Asset Path
+          <input id="asset-path" type="text" placeholder="data/attack_vector.csv">
+        </label>
+        <button type="button" class="btn ghost" id="btn-petition">Sign Petition &amp; Transmit</button>
+        <p class="hint" id="petition-status"></p>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="hero card">
+        <p class="eyebrow">Clearance · TOP SECRET / EYES ONLY · Case ID #DFIR-2024-X99</p>
+        <h2>Lateral movement and data exfiltration</h2>
+        <p><strong>To:</strong> Senior Forensic Analyst<br>
+        <strong>From:</strong> CISO, Global Finance Corp (simulated organisation in this training case)<br>
+        <strong>Subject:</strong> URGENT: Suspicious activity on FIN-WS-01</p>
+        <p>Anomalous outbound traffic was detected from workstation <code>FIN-WS-01</code> (Finance Dept). The user, “Alice”, claims she was only using Excel, but the SIEM shows connections to a known threat-actor IP.</p>
+        <p class="note">All hostnames, users, IPs, and logs in Operation Nightfall are <strong>sample/simulated training data</strong>. Global Finance Corp is a fictional case label from the original notebook, not a real firm presented as a customer.</p>
+      </section>
+
+      <div id="stage-root"></div>
+
+      <section class="card paywall" id="paywall" hidden>
+        <h2>Unlock the remaining stages</h2>
+        <p>The free preview covers the briefing and Stage 1 triage. Unlock the hunt, payload decode, correlation, damage report, Sentinel console, cybercrime challenge, and field notes.</p>
+        <a class="btn primary" id="unlock-btn" href="https://buy.stripe.com/6oU8wQ9T71Pi1hAcxsefC0k">Unlock full version — US$9</a>
+        <p class="hint">After purchase, open the unlock link you receive. This browser stores the unlock locally.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <p>Support: <a href="mailto:gwen@evecount.com">gwen@evecount.com</a></p>
+    <p>Digital product — no refunds after download/unlock.</p>
+    <p>Static in-browser rewrite of the original Streamlit + pandas workshop. No backend, no API keys, no live model calls.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

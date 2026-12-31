@@ -1,0 +1,17 @@
+Cybercrime Forensic Dataset
+Source: https://www.kaggle.com/datasets/jimohyusuf/cybercrime-forensic-dataset
+Author: Jimoh Yusuf
+License: MIT
+https://opensource.org/licenses/MIT
+
+This copy is redistributed under the MIT license for the Operation Nightfall
+training console. The Kaggle data card describes the file as simulated cyber
+activity for forensic analysis (7,400 observations). It is sample/simulated
+training data, not a live incident dump.
+
+The Operation Nightfall process_log.csv and network_log.csv files used in the
+investigation stages are generated in the browser from the same synthetic
+generator described in the original course notebook. They are simulated.
+
+assets/dataframe.png from the original repository was not copied. It is a
+W3Resource diagram and is not clearly reusable here.
